@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ランダム文章表示</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+
+    .input-box {
+      width: 100%;
+      max-width: 600px;
+      height: 120px;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      resize: none;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+    }
+
+    .result {
+      margin-top: 30px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .title-img {
+      max-width: 200px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .cursor {
+      display: inline-block;
+      margin-left: 2px;
+      animation: blink 1s steps(1) infinite;
+    }
+
+    @keyframes blink {
+      0% { opacity: 1; }
+      50% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>もあっぴーーー✌</h1>
+
+  <textarea
+  id="inputBox"
+  class="input-box"
+  placeholder="入力欄（今は未使用）"></textarea></textarea>
+  <br>
+  <button id="sendButton" onclick="showRandom()">送信</button>
+
+  <div id="result" class="result">
+    <img id="titleImage" class="title-img">
+    <p>
+      <span id="text"></span><span id="cursor" class="cursor">│</span>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
